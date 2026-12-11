@@ -1,5 +1,5 @@
 LOCALHUB V2 — UPDATED BUILD
-
+google-site-verification=6KbKDwjyNeGVd2-CYiT_CBDjBkz4T1me6bRn6UukkBA
 VISUAL UPDATES
 - New LocalHub creative-studio hero artwork used across the home, sign-in and callout backgrounds.
 - Added a storefront/retail visual to the About hero.
